@@ -18,3 +18,16 @@ The goal of this assignment is to demonstrate:
 ### 1. Install dependencies
 ```bash
 pip install -r requirements.txt
+## Output
+The script generates a structured JSON file named `output.json` containing the collected and processed data from web scraping and GitHub API.
+## Limitations
+- Uses public GitHub API rate limits (no authentication token used)
+- Basic error handling
+- Some modules are minimal due to time constraints
+## Possible Improvements
+- Add GitHub API authentication for higher rate limits
+- Improve modular structure
+- Add unit tests
+- Add retry mechanism for failed requests
+
+
