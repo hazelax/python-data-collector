@@ -15,8 +15,8 @@ The goal of this assignment is to demonstrate:
 
 ## How to Run
 
-### 1. Install dependencies
-```bash
+### Install dependencies
+bash
 pip install -r requirements.txt
 ## Output
 The script generates a structured JSON file named `output.json` containing the collected and processed data from web scraping and GitHub API.
@@ -29,5 +29,6 @@ The script generates a structured JSON file named `output.json` containing the c
 - Improve modular structure
 - Add unit tests
 - Add retry mechanism for failed requests
+
 
 
